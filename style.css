@@ -1,0 +1,390 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: inherit;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    padding: 20px 15px;
+}
+
+.mobil-menu img {
+    width: 200px;
+    object-fit: cover;
+
+
+}
+
+.mobil-menu i {
+    float: right;
+    font-size: 25px;
+    color: #5b5b5b;
+    margin: 8px 0px;
+}
+
+.desktop-menu {
+    display: none;
+}
+
+/* development section  */
+
+.development {
+    padding: 0;
+}
+
+.development-text {
+    text-align: center;
+    padding: 0 30px;
+}
+
+.development-text h1 {
+    margin: 50px 0 30px;
+    font-size: 40px;
+}
+
+.development-text p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #7e7e7e;
+}
+
+.development-text img {
+    width: 100%;
+    margin: 30px auto;
+    margin-top: 30px;
+    object-fit: cover;
+}
+
+
+/* Cards section */
+
+.cards {
+    background: #edf6f5;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.cards h1 {
+    margin-bottom: 30px;
+}
+
+.card {
+    display: inline-block;
+    text-align: center;
+    width: 250px;
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px 0 30px;
+    margin: 10px;
+}
+
+.card i {
+    color: #0aa8a7;
+    font-size: 25px;
+}
+
+.card h2 {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.card p {
+    padding: 0 50px;
+    color: #7e7e7e;
+    line-height: 1.5;
+}
+
+.experience {
+    padding-top: 80px;
+    text-align: center;
+}
+
+.experience h2 {
+    font-size: 35px;
+}
+
+.experience img {
+    object-fit: cover;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.window {
+    width: 90%;
+    min-height: 300px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #bfbfbf;
+    margin: 60px auto;
+    padding: 80px 30px;
+    text-align: center;
+
+}
+
+.window img {
+    display: inline-block;
+    width: 100%;
+
+}
+
+.window-text {
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 10px;
+}
+
+.window-text h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.window-text p {
+    line-height: 1.5;
+    color: #7e7e7e;
+    margin-bottom: 30px;
+}
+
+.window-text button {
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 25px;
+    background: #0aa8a7;
+    border: none;
+
+}
+
+footer {
+    background: #edf6f5;
+    padding-bottom: 15px;
+    padding-left: 10px;
+}
+
+.foot h2 {
+    padding: 30px 0 15px;
+}
+
+.foot ul {
+    color: #7e7e7e;
+    li {
+        line-height: 1.5;
+    }
+}
+
+.bigspring img {
+    margin-top: 30px;
+}
+
+.bigspring p {
+    color: #7e7e7e;
+    padding-bottom: 15px;
+}
+
+.social i {
+    width: 40px;
+    height: 40px;
+    color: #0aa8a7;
+    border: 1px solid #0aa8a7;
+    padding: 10px;
+    border-radius: 50%;
+    transition: .3s;
+    margin-right: 8px;
+}
+
+.social i:hover {
+    background: #0aa8a7;
+    color: #fff;
+}
+
+.fthr {
+    border: none;
+    border-top: 1px solid #cdcbcb;
+    width: 95%;
+    margin: 15px 0;
+}
+
+.dsn {
+    text-align: center;
+    font-size: 13px;
+}
+
+
+
+/* desktop ucun olcu */
+@media only screen and (min-width: 768px) {
+    .mobil-menu {
+        display: none;
+    }
+
+    .desktop-menu {
+        display: block;
+        margin: 20px;
+        text-align: center;
+    }
+
+    .desktop-menu img {
+        width: 180px;
+        object-fit: cover;
+        vertical-align: middle;
+    }
+
+    .desktop-menu ul {
+        display: inline-block;
+        margin: 10px 70px;
+    }
+
+    .desktop-menu ul li {
+        display: inline-block;
+        margin: 0 20px;
+
+        a {
+            font-size: 16px;
+            color: black;
+            transition: .3s;
+        }
+    }
+
+    .desktop-menu .btnstrt {
+        background: #0aa8a7;
+        color: white;
+        padding: 13px 25px;
+        font-size: 19px;
+        border-radius: 25px;
+        font-size: 18px;
+        transition: .3s;
+    }
+
+    .desktop-menu .btnstrt:hover {
+        padding: 15px 30px;
+        box-shadow: 0 0 10px #7e7e7e;
+    }
+
+    .desktop-menu ul li a:hover {
+        color: #0aa8a7;
+    }
+
+    .development {
+        width: 75%;
+        margin: auto;
+    }
+
+    .development-text h1 {
+        font-size: 50px;
+        margin-top: 90px;
+        font-weight: 550;
+    }
+
+    .development-text img {
+        width: 45%;
+    }
+
+
+    .cards {
+        padding: 80px 0px;
+    }
+
+    .cards h1 {
+        font-size: 40px;
+        margin-bottom: 50px;
+        font-weight: 550;
+    }
+
+    .card {
+        width: 400px;
+        margin: 10px;
+    }
+
+    .card p {
+        padding: 0 30px;
+    }
+
+    .experience {
+        padding-top: 80px;
+        text-align: center;
+    }
+
+    .experience h2 {
+        font-size: 35px;
+    }
+
+    .experience img {
+        object-fit: cover;
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .window {
+        width: 70%;
+        min-height: 300px;
+        border-radius: 15px;
+        box-shadow: 0 0 10px #bfbfbf;
+        margin: 60px auto;
+        padding: 80px 130px;
+
+    }
+
+    .window img {
+        display: inline-block;
+
+
+    }
+
+    .window-text {
+        display: inline-block;
+        vertical-align: top;
+        margin-left: 10px;
+    }
+
+    .window-text h2 {
+        font-size: 35px;
+        margin-bottom: 30px;
+    }
+
+    .window-text p {
+        line-height: 1.5;
+        color: #7e7e7e;
+        margin-bottom: 30px;
+    }
+
+    .window-text button {
+        color: #fff;
+        padding: 15px 25px;
+        border-radius: 25px;
+        background: #0aa8a7;
+        border: none;
+
+    }
+
+    footer {
+        padding-top: 40px;
+    }
+
+    .container {
+        width: 1000px;
+        margin: auto;
+    }
+
+    .foot {
+        display: inline-block;
+        width: 24%;
+        line-height: 1.8;
+        vertical-align: top;
+
+        h2 {
+            margin: 0 0 15px;
+        }
+
+        ul {
+            color: #7e7e7e;
+        }
+    }
+
+    .bigspring p {
+        color: #7e7e7e
+    }
+
+
+
+}
